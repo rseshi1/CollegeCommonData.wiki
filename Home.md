@@ -1,10 +1,90 @@
-<div _ngcontent-ng-c4104609632="" class="chat-panel-content" style="container: chat-panel-content / inline-size; display: flex; -webkit-box-flex: 1; flex: 1 1 0%; -webkit-box-orient: vertical; -webkit-box-direction: normal; flex-direction: column; margin-block-start: 1rem; overflow: auto; padding-block-start: 1rem; padding-inline: 1rem; scroll-behavior: smooth; position: relative; color: rgb(31, 31, 31); font-family: Times; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div _ngcontent-ng-c4104609632="" class="chat-message-pair ng-star-inserted"><chat-message _ngcontent-ng-c4104609632="" class="individual-message ng-star-inserted" _nghost-ng-c1706896388=""><div _ngcontent-ng-c1706896388="" class="to-user-container" jslog="189018;track:impression" style="padding-inline-end: 2rem; padding-block-end: 1rem; display: flex; -webkit-box-pack: start; justify-content: flex-start;"><mat-card _ngcontent-ng-c1706896388="" class="mat-mdc-card mdc-card to-user-message-card-content" style="display: flex; flex-direction: column; box-sizing: border-box; position: relative; border-style: solid; border-width: 0px; background: none; border-color: rgb(248, 250, 253); border-radius: 1rem; box-shadow: none; color: rgb(19, 19, 20); inline-size: 580px; min-block-size: 65px; max-inline-size: 900px; padding: 0px;"><mat-card-content _ngcontent-ng-c1706896388="" class="mat-mdc-card-content message-content to-user-message-inner-content" style="display: flex; padding: 16px 16px 0px; box-sizing: border-box; max-inline-size: 900px; block-size: fit-content; overflow-wrap: break-word; inline-size: 580px; overflow-y: auto; padding-inline: 0.3125rem;"><div _ngcontent-ng-c1706896388="" class="message-text-content mat-body-medium" style="font: 400 14px / 1.5rem &quot;Google Sans Text&quot;, &quot;Google Sans&quot;, sans-serif; letter-spacing: normal; overflow-y: auto; white-space: pre-wrap; margin-bottom: 0px;"><div _ngcontent-ng-c1706896388="" class="ng-star-inserted"><labs-tailwind-structural-element-view-v2 _ngcontent-ng-c1706896388="" _nghost-ng-c3546964937="" class="ng-star-inserted" style="display: block;"><div _ngcontent-ng-c3546964937="" class="paragraph heading2 ng-star-inserted" data-start-index="432" style="font: 500 16px / 2rem &quot;Google Sans Text&quot;, &quot;Google Sans&quot;, sans-serif; letter-spacing: normal; margin-block-end: 0.75rem;"><span _ngcontent-ng-c3546964937="" data-start-index="432" class="ng-star-inserted">I. General Institution Information</span></div></labs-tailwind-structural-element-view-v2><labs-tailwind-structural-element-view-v2 _ngcontent-ng-c1706896388="" _nghost-ng-c3546964937="" class="ng-star-inserted" style="display: block;"><div _ngcontent-ng-c3546964937="" class="paragraph normal ng-star-inserted" data-start-index="466" style="font: 400 14px / 1.5rem &quot;Google Sans Text&quot;, &quot;Google Sans&quot;, sans-serif; letter-spacing: normal; margin-block-end: 0.75rem;"><span _ngcontent-ng-c3546964937="" data-start-index="466" class="ng-star-inserted">UNC-Chapel Hill is consistently identified as a </span><b _ngcontent-ng-c3546964937="" data-start-index="514" class="ng-star-inserted">Public</b><span _ngcontent-ng-c3546964937="" data-start-index="520" class="ng-star-inserted"> institution and is a </span><b _ngcontent-ng-c3546964937="" data-start-index="542" class="ng-star-inserted">Coeducational college</b><span _ngcontent-ng-c3546964937="" class="ng-star-inserted"><button _ngcontent-ng-c3546964937="" dialoglabel="Citation Details" triggerdescription="Click to open citation details" class="xap-inline-dialog citation-marker ng-star-inserted" jslog="219344;track:generic_click,impression,hover" aria-haspopup="dialog" aria-describedby="cdk-describedby-message-ng-1-19" cdk-describedby-host="ng-1" data-disabled="false" style="font: 500 11.008px / 16px &quot;Google Sans Text&quot;, &quot;Google Sans&quot;, sans-serif; letter-spacing: 0.096px; border: 0px; border-radius: 50%; height: 20px; margin-inline-start: 4px; min-width: 20px; cursor: pointer; background-color: rgb(237, 239, 250); color: rgb(27, 27, 28); transition: opacity 0.2s linear; opacity: 1; user-select: none;"></button></span><span _ngcontent-ng-c3546964937="" class="ng-star-inserted"><button _ngcontent-ng-c3546964937="" class="citation-marker" jslog="219344;track:generic_click,impression,hover" style="font: 500 11.008px / 16px &quot;Google Sans Text&quot;, &quot;Google Sans&quot;, sans-serif; letter-spacing: 0.096px; border: 0px; border-radius: 50%; height: 20px; margin-inline-start: 4px; min-width: 20px; cursor: pointer; background-color: rgb(237, 239, 250); color: rgb(27, 27, 28); transition: opacity 0.2s linear; opacity: 1; user-select: none;"></button></span><span _ngcontent-ng-c3546964937="" data-start-index="563" class="ng-star-inserted">.</span></div></labs-tailwind-structural-element-view-v2><labs-tailwind-structural-element-view-v2 _ngcontent-ng-c1706896388="" _nghost-ng-c3546964937="" class="ng-star-inserted" style="display: block;">
-Metric | Details | Source
--- | -- | --
-Academic Calendar | Semester system |  
-Degrees Offered | Certificate, Bachelor's, Postbachelor's certificate, Master's, Post-master's certificate, Doctoral degrees (research/scholarship, professional practice) |  
-URL for CDS Responses | The institution posts its CDS responses online |  
-URL for Online Application | https://admissions.unc.edu/apply/ |  
-Diversity URL (2023-24) | https://diversity.unc.edu/ |  
+5 Surprising Truths Buried in UNC-Chapel Hill's Official Data
 
-</labs-tailwind-structural-element-view-v2></div></div></mat-card-content><mat-card-actions _ngcontent-ng-c1706896388="" class="mat-mdc-card-actions mdc-card__actions message-actions ng-star-inserted" style="display: flex; flex-direction: row; align-items: center; box-sizing: border-box; min-height: 52px; padding: 0px; -webkit-box-align: center; -webkit-box-pack: start; justify-content: start; gap: 0.5rem;"><chat-actions _ngcontent-ng-c1706896388="" class="actions-container ng-star-inserted" _nghost-ng-c4031998542="" style="display: flex; -webkit-box-orient: horizontal; -webkit-box-direction: normal; flex-direction: row; margin-block-start: 0px;"><div _ngcontent-ng-c4031998542="" class="action ng-star-inserted" style="-webkit-box-flex: 1; flex-grow: 1;"><div _ngcontent-ng-c4031998542=""><span _ngcontent-ng-c4031998542="" class="mat-mdc-tooltip-trigger" aria-describedby="cdk-describedby-message-ng-1-16" cdk-describedby-host="ng-1"></span></div></div><div _ngcontent-ng-c4031998542="" class="action ng-star-inserted"><div _ngcontent-ng-c4031998542=""><span _ngcontent-ng-c4031998542="" class="mat-mdc-tooltip-trigger" aria-describedby="cdk-describedby-message-ng-1-17" cdk-describedby-host="ng-1"></span></div></div><div _ngcontent-ng-c4031998542="" class="action ng-star-inserted"><div _ngcontent-ng-c4031998542=""><span _ngcontent-ng-c4031998542="" class="mat-mdc-tooltip-trigger" aria-describedby="cdk-describedby-message-ng-1-18" cdk-describedby-host="ng-1"></span></div></div></chat-actions></mat-card-actions></mat-card></div></chat-message></div></div><div _ngcontent-ng-c4104609632="" class="jump-to-bottom-button-container is-hidden" style="align-self: center; height: 0px; opacity: 0; transform: translateY(0px); transition: transform 0.5s, opacity 0.5s, visibility 0.5s step-end, -webkit-transform 0.5s; z-index: 1; visibility: hidden; color: rgb(31, 31, 31); font-family: Times; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></div><omnibar _ngcontent-ng-c4104609632="" _nghost-ng-c2604360731="" class="ng-tns-c2604360731-1 ng-star-inserted" style="background-color: rgb(255, 255, 255); position: relative; border-radius: 16px; z-index: 2; color: rgb(31, 31, 31); font-family: Times; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div _ngcontent-ng-c2604360731="" class="omnibar-container ng-tns-c2604360731-1" style="background: none; border: 1px solid rgb(144, 146, 153); border-radius: 16px; -webkit-box-flex: 0; flex-grow: 0; margin-block-end: 1rem; margin-inline: 16px; padding: 0px; z-index: 1;"><div _ngcontent-ng-c2604360731="" class="bottom-container ng-tns-c2604360731-1" style="display: flex; -webkit-box-orient: horizontal; -webkit-box-direction: normal; flex-direction: row; -webkit-box-pack: center; justify-content: center; padding-block-start: 0px;"><div _ngcontent-ng-c2604360731="" class="query-box-container ng-tns-c2604360731-1" style="-webkit-box-flex: 2.5; flex-grow: 2.5; max-inline-size: 100%;"><query-box _ngcontent-ng-c2604360731="" class="ng-tns-c2604360731-1" _nghost-ng-c241329022=""><div _ngcontent-ng-c241329022="" class="query-box" style="-webkit-box-flex: 1; flex-grow: 1; display: flex; block-size: 56px; container: query-box / inline-size;"><div _ngcontent-ng-c241329022="" class="input-group" style="background: none; border-radius: 0px; display: flex; -webkit-box-flex: 1; flex-grow: 1; min-inline-size: min-content; padding-inline-start: 15px;"><form _ngcontent-ng-c241329022="" novalidate="" class="form ng-untouched ng-pristine ng-valid" style="display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; flex-direction: column; -webkit-box-flex: 1; flex-grow: 1; gap: 4px;"><div _ngcontent-ng-c241329022="" class="message-container" style="display: flex; -webkit-box-align: center; align-items: center;"></div></form></div></div></query-box></div></div></div></omnibar><br class="Apple-interchange-newline">
+Introduction: Beyond the Brochure
+
+The college admissions process can feel like navigating a maze in the dark. With glossy brochures, perfectly curated campus tours, and soaring marketing claims, it's often hard to separate the signal from the noise. For highly selective universities like the University of North Carolina at Chapel Hill, the myths and legends surrounding admissions can be particularly intimidating.
+
+But what if you could bypass the marketing and get a direct look at the numbers? Every year, universities like UNC are required to publish a "Common Data Set," a standardized report packed with official statistics on everything from admissions and enrollment to financial aid and graduation. These documents aren't flashy, but they are factual.
+
+This article digs into five years of UNC's official data to uncover the story behind the statistics. We've sifted through the reports to find the five most surprising, counter-intuitive, and impactful truths about what it really takes to get in, afford, and succeed at UNC-Chapel Hill.
+
+1. Getting In Is Harder Than Ever
+
+While it's no secret that UNC is a top public university, the data reveals just how dramatically the admissions landscape has tightened in a very short time. The competition to become a Tar Heel has intensified on a scale that many prospective students and families may not realize.
+
+The trend in application volume versus the admission rate tells a stark story:
+
+* Fall 2019: 42,466 applicants, 22.6% admission rate.
+* Fall 2021: 53,776 applicants, 19.2% admission rate.
+* Fall 2023: 57,902 applicants, 18.7% admission rate.
+* Fall 2024: 66,535 applicants, 15.3% admission rate.
+
+In just five years, the applicant pool has exploded by over 24,000 students while the admission rate plummeted by more than 7 percentage points. This isn't just a gradual increase in competition; it's a paradigm shift. An applicant with a profile that might have been a strong admit in 2019 could now find themselves on the waitlist or denied. This dramatic shift underscores the need for a flawlessly executed application, as the margin for error has all but vanished.
+
+2. The Waitlist Is a Long Shot (At Best)
+
+For thousands of hopeful applicants, being placed on the waitlist can feel like a glimmer of hope—a second chance at admission. However, UNC's data shows that the waitlist is far from a safety net. This is where the data tells a cautionary tale: it's a lottery ticket, with odds that are both incredibly low and wildly unpredictable from year to year.
+
+Consider the starkly different outcomes for students who accepted a spot on the waitlist in recent years:
+
+* Fall 2021: 6,564 students accepted a spot on the waitlist; 647 were ultimately admitted (9.9%).
+* Fall 2023: 4,633 students accepted a spot on the waitlist; only 36 were admitted (0.8%—or just 36 out of 4,633 hopefuls).
+* Fall 2024: 4,084 students accepted a spot on the waitlist; 295 were admitted (7.2%).
+
+The takeaway for applicants is stark: treat a waitlist offer as a pleasant surprise, not a viable plan. Immediately commit to and get excited about one of your other accepted schools. If the UNC lottery ticket pays off, you'll have a decision to make. If not, you will have already moved forward without losing momentum or heart.
+
+3. The Test-Optional Paradox: Fewer Scores, but Higher Than Ever
+
+Since UNC, like many universities, adopted a test-optional admissions policy, the role of the SAT and ACT has changed dramatically. The data for the Fall 2024 entering class shows that a minority of enrolled students now submit standardized test scores: only 28% submitted an SAT score and 41% submitted an ACT score.
+
+Herein lies the paradox: while fewer students are submitting scores, the scores of those who do are higher than ever before. The mid-50% range for enrolled students in Fall 2024 is exceptionally high:
+
+* SAT Composite: 1400 - 1530
+* ACT Composite: 30 - 34
+
+To put that in perspective, the ranges for the Fall 2019 class (before the widespread adoption of test-optional policies) were 1300-1470 for the SAT and 27-33 for the ACT.
+
+This suggests a powerful self-selection effect. Applicants with anything less than top-tier scores are increasingly choosing not to submit them, which in turn drives up the reported averages. When you evaluate your chances, this makes the published test score ranges appear even more intimidating than in the past, when they represented a much broader swath of the applicant pool.
+
+4. A Surprising Stat on Affordability: Most Grads Have No Student Debt
+
+While the national media paints a bleak picture of student debt, UNC's data offers a dramatically different—and far more hopeful—story for the majority of its students. Here, the data flips the script on the national narrative, directly challenging the assumption that a top-tier degree must come with a mountain of debt.
+
+The numbers for the 2024 graduating class are unambiguous: a clear majority of students graduate from UNC without any student loan debt. In fact, only 26% of the graduating class had borrowed from any student loan program.
+
+Furthermore, for the minority of students who did take on loans, the debt load was significantly below the national average. The average cumulative principal borrowed for a graduating UNC student was $20,382. This is likely influenced by strong financial aid programs, including a landmark initiative described in the data set:
+
+The Carolina Covenant® program - a no-loans program for qualifying low-income students (whether in-state or out-of-state) who gain admission to the University.
+
+This data point provides a powerful counter-narrative, proving that a world-class degree does not have to come with a decade of payments.
+
+5. What UNC Really Cares About (and What It Doesn't)
+
+One of the most valuable sections of the Common Data Set is a simple grid where the university must rank the importance of various factors in its admissions decisions. This table (Section C7) cuts through the speculation and provides a clear hierarchy of what UNC's admissions office values most. The results are illuminating.
+
+What's "Very Important":
+
+* Rigor of your high school classes
+* Academic GPA
+* Application Essay
+* Extracurricular Activities
+* Talent and Ability
+* Character and Personal Qualities
+* State Residency
+
+What's "Not Considered":
+
+* Interview
+* Geographical Residence
+* Religious affiliation/commitment
+* Level of Applicant's Interest
+
+The key insight here is the balance. While UNC's "Not Considered" list—especially the exclusion of demonstrated interest—frees you from performing for the admissions office, the "Very Important" list shows exactly where to reinvest that energy: into building a compelling narrative of character, talent, and intellectual curiosity that shines through your essays and activities. UNC is signaling that who you are and what you've pursued with passion matters just as much as your transcript.
+
+Conclusion: A Clearer Path Forward
+
+The glossy marketing materials have their place, but for a truly clear-eyed view of a university, the official data is indispensable. The numbers from UNC-Chapel Hill's own reports paint a picture of an institution that has become dramatically more selective, where the waitlist is uncertain, and where test scores tell a new, more complex story. At the same time, it's a place where character is paramount, demonstrated interest is irrelevant, and where a majority of students can earn a world-class degree without taking on debt.
+
+This is the power of data: it replaces myth with reality and provides a clearer, more honest map of the road ahead.
+
+Now that you've seen what the numbers say, how might it change your approach to the college admissions journey?
