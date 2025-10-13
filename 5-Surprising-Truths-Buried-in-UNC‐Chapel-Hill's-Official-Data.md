@@ -1,6 +1,5 @@
-5 Surprising Truths Buried in UNC-Chapel Hill's Official Data
 
-Introduction: Beyond the Brochure
+#Introduction: Beyond the Brochure
 
 The college admissions process can feel like navigating a maze in the dark. With glossy brochures, perfectly curated campus tours, and soaring marketing claims, it's often hard to separate the signal from the noise. For highly selective universities like the University of North Carolina at Chapel Hill, the myths and legends surrounding admissions can be particularly intimidating.
 
